@@ -57,15 +57,7 @@
     allow="camera; microphone">
   </iframe>
 
-  <a
-    class="open-app"
-    href="https://script.google.com/macros/s/AKfycbxI_rPaKdG1mLrogsyMQBukamRf7BHoxiGx8Sa1F45pCVg_4LRmeClbwfWrjQnJQ0zu/exec"
-    target="_blank"
-    rel="noopener">
-    Buka di tab baru
-  </a>
-
-  <script>
+   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', function () {
         navigator.serviceWorker.register('./service-worker.js', { scope: './' })
