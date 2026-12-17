@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "SEMANGAT - Griya Sehat Rahmawati",
+  "short_name": "SEMANGAT",
+  "description": "Aplikasi Griya Sehat Rahmawati",
+  "lang": "id-ID",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f8f7",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
