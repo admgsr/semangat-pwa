@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="SEMANGAT - Aplikasi Griya Sehat Rahmawati">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <title>SEMANGAT | Griya Sehat Rahmawati</title>
+  <style>
+    :root{color-scheme:light;--teal:#0f766e;--ink:#183334;--muted:#607575;--line:#dce8e6}
+    *{box-sizing:border-box}
+    body{margin:0;background:#f4f8f7;color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    header{display:flex;align-items:center;gap:12px;padding:14px 18px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+    header img{width:42px;height:42px}
+    h1{font-size:18px;line-height:1.2;margin:0}
+    header p{font-size:12px;color:var(--muted);margin:3px 0 0}
+    .actions{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+    button,.open-link{border:0;border-radius:10px;padding:10px 14px;background:var(--teal);color:#fff;font-weight:650;text-decoration:none;font:inherit;font-size:14px;cursor:pointer}
+    #install{display:none}
+    main{padding:12px;max-width:1500px;margin:auto}
+    .notice{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 13px;margin-bottom:10px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--muted);font-size:13px}
+    .frame-wrap{height:calc(100dvh - 150px);min-height:480px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+    iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+    @media(max-width:600px){header{padding:12px}main{padding:8px}.notice{align-items:flex-start;flex-direction:column}.frame-wrap{height:calc(100dvh - 172px);min-height:420px}.actions{gap:6px}button,.open-link{padding:9px 11px}}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./icon.svg" alt="">
+    <div><h1>SEMANGAT</h1><p>Griya Sehat Rahmawati</p></div>
+    <div class="actions">
+      <button id="install" type="button">Instal aplikasi</button>
+      <a class="open-link" href="https://script.google.com/macros/s/AKfycbz6LnbidJY2ufuGNcV6BMtsFE1iE5UpErDMkUhjcqwolhrHfd65wruoFNcZjIkNT4tt/exec" target="_blank" rel="noopener">Buka terpisah</a>
+    </div>
+  </header>
+  <main>
+    <div class="notice"><span>Aplikasi membutuhkan koneksi internet. Data dan halaman SEMANGAT tidak disimpan secara offline.</span><span id="status">Memuat SEMANGAT…</span></div>
+    <section class="frame-wrap" aria-label="Aplikasi SEMANGAT">
+      <iframe id="app" title="SEMANGAT" src="https://script.google.com/macros/s/AKfycbz6LnbidJY2ufuGNcV6BMtsFE1iE5UpErDMkUhjcqwolhrHfd65wruoFNcZjIkNT4tt/exec" allow="camera; microphone; clipboard-read; clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </section>
+  </main>
+  <script>
+    let installPrompt;
+    const installButton=document.getElementById('install');
+    window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;installButton.style.display='inline-block'});
+    installButton.addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;installButton.style.display='none'});
+    window.addEventListener('appinstalled',()=>{installButton.style.display='none'});
+    const frame=document.getElementById('app');
+    frame.addEventListener('load',()=>{document.getElementById('status').textContent='Halaman SEMANGAT sudah dimuat. Jika area aplikasi kosong atau ditolak, pilih “Buka terpisah”.'});
+    if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{document.getElementById('status').textContent='Mode aplikasi siap; service worker belum aktif.'}))}
+  </script>
+</body>
+</html>
