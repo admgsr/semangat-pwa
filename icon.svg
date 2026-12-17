@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f766e"/>
+  <path d="M256 86c-94 0-170 76-170 170s76 170 170 170 170-76 170-170S350 86 256 86Z" fill="#fff" opacity=".13"/>
+  <path d="M256 130v252M130 256h252" stroke="#fff" stroke-width="34" stroke-linecap="round"/>
+  <path d="M176 176l160 160M336 176 176 336" stroke="#fff" stroke-width="20" stroke-linecap="round" opacity=".82"/>
+  <text x="256" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#fff">SEMANGAT</text>
+</svg>
