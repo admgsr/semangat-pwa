@@ -1,1 +1,22 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Logo SEMANGAT RMS Griya Sehat Rahmawati</title>
+  <rect width="512" height="512" rx="54" fill="#ffffff"/>
+  <g transform="translate(0 3)">
+    <path d="M256 30 380 118 Q390 126 390 143 V254 Q390 270 374 270 H138 Q122 270 122 254 V143 Q122 126 136 118 Z" fill="#168747"/>
+    <g fill="#f7c600">
+      <path d="M256 73 C218 113 225 151 256 177 C287 151 294 113 256 73Z"/>
+      <path d="M185 146 C179 190 203 218 245 224 C253 184 232 158 185 146Z"/>
+      <path d="M327 146 C333 190 309 218 267 224 C259 184 280 158 327 146Z"/>
+    </g>
+    <g fill="#ffffff">
+      <path d="M245 270 C225 251 202 241 185 220 C175 208 164 208 157 216 C151 224 156 236 165 247 C148 241 137 226 132 205 L124 166 C122 153 112 149 104 156 C98 162 100 174 102 186 L111 228 C117 257 138 275 170 286 L245 286Z"/>
+      <path d="M267 270 C287 251 310 241 327 220 C337 208 348 208 355 216 C361 224 356 236 347 247 C364 241 375 226 380 205 L388 166 C390 153 400 149 408 156 C414 162 412 174 410 186 L401 228 C395 257 374 275 342 286 L267 286Z"/>
+      <path d="M232 253 Q256 265 280 253 L270 286 H242Z"/>
+    </g>
+    <text x="256" y="337" text-anchor="middle" font-family="Georgia,serif" font-size="72" font-weight="bold" fill="#168747" letter-spacing="1">RMS</text>
+    <text x="256" y="411" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="800" fill="#168747" letter-spacing="-1.5">SEMANGAT</text>
+    <text x="256" y="438" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#168747">Sistem Manajemen Keuangan &amp; Akuntansi Terpadu</text>
+    <text x="256" y="458" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#168747">Griya Sehat Rahmawati</text>
+  </g>
+</svg>
